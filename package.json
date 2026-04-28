@@ -1,0 +1,19 @@
+{
+  "name": "lmstudio-vision-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "mime-types": "^3.0.2",
+    "playwright": "^1.59.1",
+    "zod": "^4.3.6"
+  }
+}
